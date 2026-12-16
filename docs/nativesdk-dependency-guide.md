@@ -49,8 +49,6 @@ buildscript {
     repositories {
         mavenLocal()
         maven { url "https://maven-other.tuya.com/repository/maven-commercial-releases/" }
-        // Tuya 预发布仓库，按需保留
-        maven { url "https://maven.tuya-inc.top/repository/maven-android-pre/" }
 
         google()
         mavenCentral()
@@ -66,7 +64,6 @@ buildscript {
 
 allprojects {
     repositories {
-        maven { url "https://maven.tuya-inc.top/repository/maven-android-pre/" }
         maven { url "https://maven-other.tuya.com/repository/maven-commercial-releases/" }
 
         google()
